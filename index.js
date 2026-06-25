@@ -54,4 +54,4 @@ client.on('messageCreate', async (message) => {
 });
 
 // حط التوكن هنا
-client.login('MTUxOTU4MjU2MzE1OTUwNzAyNg.GocYfQ.6IT9QnCFGPdJqyUTw33SXOUUGdIqWOxv26_L5Q');
+client.login(process.env.TOKEN);
